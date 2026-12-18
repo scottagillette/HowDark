@@ -12,7 +12,6 @@ import lombok.Getter;
 import lombok.extern.slf4j.Slf4j;
 
 import java.math.BigDecimal;
-import java.math.MathContext;
 import java.math.RoundingMode;
 import java.util.List;
 
@@ -126,9 +125,12 @@ public class Hydra extends Monster {
             if (headsToRegrow > 0) {
                 // Regrow 2 heads per head "slot" to regrow!
                 int totalHeadsToRegrow = headsToRegrow * 2;
-                log.info("{} regrows {} heads!", actor.getName(), totalHeadsToRegrow);
-                actor.healDamage(totalHeadsToRegrow * 11);
+
                 maximumNumberOfHeads = maximumNumberOfHeads + totalHeadsToRegrow;
+
+                log.info("{} regrows {} heads!", actor.getName(), totalHeadsToRegrow);
+                actor.setMaxHitPoints(actor.getMaxHitPoints() + (totalHeadsToRegrow * 11));
+                actor.healDamage(totalHeadsToRegrow * 11);
             }
         }
     }

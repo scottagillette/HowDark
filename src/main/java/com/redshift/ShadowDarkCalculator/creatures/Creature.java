@@ -197,6 +197,12 @@ public interface Creature {
     void setDyingDice(Dice dyingDice);
 
     /**
+     * Sets the maximum hit points of the creature.
+     */
+
+    void setMaxHitPoints(int hitPoints);
+
+    /**
      * Sets if this creature will flee because of morale checks.
      */
 

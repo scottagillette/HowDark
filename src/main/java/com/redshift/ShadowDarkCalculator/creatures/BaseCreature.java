@@ -27,7 +27,7 @@ public abstract class BaseCreature implements Creature {
     private int currentHitPoints;
     private boolean dead = false;
     private boolean hasLuckToken = false;
-    private final int hitPoints;
+    private int hitPoints;
     private final int level;
     private final String name;
     private final SingleTargetSelector singleTargetSelector;
@@ -256,6 +256,16 @@ public abstract class BaseCreature implements Creature {
     @Override
     public void setDyingDice(Dice dice) {
         this.dyingDice = dice;
+    }
+
+    @Override
+    public void setMaxHitPoints(int hitPoints) {
+        if (hitPoints < 1) throw new IllegalStateException("Negative max hit points not allowed.");
+
+        this.hitPoints = hitPoints;
+        if (currentHitPoints > hitPoints) {
+            currentHitPoints = hitPoints;
+        }
     }
 
     @Override
