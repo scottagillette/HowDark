@@ -120,17 +120,19 @@ public class Hydra extends Monster {
          */
 
         private void regrowHeads(Creature actor) {
-            int headsToRegrow = maximumNumberOfHeads - calculateHeads(actor);
+            int currentHeads = calculateHeads(actor);
 
-            if (headsToRegrow > 0) {
+            int headSlotsToRegrow = maximumNumberOfHeads - currentHeads;
+
+            if (headSlotsToRegrow > 0) {
                 // Regrow 2 heads per head "slot" to regrow!
-                int totalHeadsToRegrow = headsToRegrow * 2;
+                int headsToRegrow = headSlotsToRegrow * 2;
 
-                maximumNumberOfHeads = maximumNumberOfHeads + totalHeadsToRegrow;
+                maximumNumberOfHeads = currentHeads + headsToRegrow;
 
-                log.info("{} regrows {} heads!", actor.getName(), totalHeadsToRegrow);
-                actor.setMaxHitPoints(actor.getMaxHitPoints() + (totalHeadsToRegrow * 11));
-                actor.healDamage(totalHeadsToRegrow * 11);
+                log.info("{} regrows {} heads!", actor.getName(), headsToRegrow);
+                actor.setMaxHitPoints(maximumNumberOfHeads * 11);
+                actor.healDamage(headsToRegrow * 11);
             }
         }
     }
