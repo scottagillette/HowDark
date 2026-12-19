@@ -29,6 +29,10 @@ import static com.redshift.ShadowDarkCalculator.dice.SingleDie.*;
 @Slf4j
 public class Hydra extends Monster {
 
+    public Hydra(String name) {
+        this(name, 5);
+    }
+
     public Hydra(String name, int heads) {
         super(
                 name,

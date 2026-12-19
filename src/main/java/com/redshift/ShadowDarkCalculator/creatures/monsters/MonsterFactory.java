@@ -47,6 +47,7 @@ public final class MonsterFactory {
         register("giant-rat", GiantRat::new);
         register("giant-snake", GiantSnake::new);
         register("giant-spider", GiantSpider::new);
+        register("lion", Lion::new);
         register("sting-bat", StingBat::new);
         register("tar-bat", TarBat::new);
         register("void-spider", VoidSpider::new);
@@ -115,6 +116,7 @@ public final class MonsterFactory {
         register("chuul", Chuul::new);
         register("ettercap", Ettercap::new);
         register("gargoyle", Gargoyle::new);
+        register("hydra", Hydra::new);
         register("manticore", Manticore::new);
         register("medusa", Medusa::new);
         register("mimic", Mimic::new);
