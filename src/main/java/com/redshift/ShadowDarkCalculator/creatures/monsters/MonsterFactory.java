@@ -48,6 +48,7 @@ public final class MonsterFactory {
         register("giant-snake", GiantSnake::new);
         register("giant-spider", GiantSpider::new);
         register("lion", Lion::new);
+        register("scorpion", Scorpion::new);
         register("sting-bat", StingBat::new);
         register("tar-bat", TarBat::new);
         register("void-spider", VoidSpider::new);

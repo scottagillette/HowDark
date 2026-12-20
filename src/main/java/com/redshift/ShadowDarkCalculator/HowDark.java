@@ -1,6 +1,8 @@
 package com.redshift.ShadowDarkCalculator;
 
 import com.redshift.ShadowDarkCalculator.creatures.monsters.beasts.Lion;
+import com.redshift.ShadowDarkCalculator.creatures.monsters.beasts.Scorpion;
+import com.redshift.ShadowDarkCalculator.creatures.monsters.undead.Shadow;
 import com.redshift.ShadowDarkCalculator.fights.FightConfig;
 import com.redshift.ShadowDarkCalculator.fights.FightConfigLoader;
 import com.redshift.ShadowDarkCalculator.fights.FightResult;
@@ -45,8 +47,15 @@ public class HowDark {
                     new LostCitadelPartyYamlBuilder().build(),
 //                    new RandomLevel1PartyBuilder().build(),
 //                    new RandomLevel1PartyBuilder(4, 8066571980744823443L).build(),
-
-                    List.of(new Lion("Lion 1"), new Lion("Lion 2"))
+                    List.of(
+                            new Scorpion("Scorpion 1"),
+                            new Scorpion("Scorpion 2"),
+                            new Scorpion("Scorpion 3"),
+                            new Scorpion("Scorpion 4"),
+                            new Scorpion("Scorpion 5"),
+                            new Scorpion("Scorpion 6")
+                    )
+//                    List.of(new Lion("Lion 1"), new Lion("Lion 2"))
 //                    List.of(new Hydra("Hydra", 5))
 //                    List.of(new Gargoyle("Gargoyle"))
 //                    List.of(new GiantFrog("Giant Frog 1"), new GiantFrog("Giant Frog 2"), new GiantFrog("Giant Frog 3"))
@@ -166,7 +175,7 @@ public class HowDark {
 //                    )
 //                    List.of(new Wight("Armored Undead Warrior"))
 //                    List.of(new Ghast("Ghast"))
-//                    List.of(new Shadow("Shadow 1"), new Shadow("Shadow 2"))
+//                    List.of(new Shadow("Shadow 1"), new Shadow("Shadow 2"), new Shadow("Shadow 3"))
 //                    List.of(new Bugbear("Bugbear 1"), new Bugbear("Bugbear 2"))
 //                    List.of(new Wraith("Wraith"))
 //                    List.of(new Mummy("Mummy of Death"))
