@@ -1,8 +1,7 @@
 package com.redshift.ShadowDarkCalculator;
 
-import com.redshift.ShadowDarkCalculator.creatures.monsters.beasts.Lion;
-import com.redshift.ShadowDarkCalculator.creatures.monsters.beasts.Scorpion;
-import com.redshift.ShadowDarkCalculator.creatures.monsters.undead.Shadow;
+import com.redshift.ShadowDarkCalculator.creatures.monsters.humanoid.Mage;
+import com.redshift.ShadowDarkCalculator.creatures.monsters.humanoid.Soldier;
 import com.redshift.ShadowDarkCalculator.fights.FightConfig;
 import com.redshift.ShadowDarkCalculator.fights.FightConfigLoader;
 import com.redshift.ShadowDarkCalculator.fights.FightResult;
@@ -47,14 +46,16 @@ public class HowDark {
                     new LostCitadelPartyYamlBuilder().build(),
 //                    new RandomLevel1PartyBuilder().build(),
 //                    new RandomLevel1PartyBuilder(4, 8066571980744823443L).build(),
-                    List.of(
-                            new Scorpion("Scorpion 1"),
-                            new Scorpion("Scorpion 2"),
-                            new Scorpion("Scorpion 3"),
-                            new Scorpion("Scorpion 4"),
-                            new Scorpion("Scorpion 5"),
-                            new Scorpion("Scorpion 6")
-                    )
+
+                    List.of(new Mage("Mage"), new Soldier("Soldier 1"), new Soldier("Soldier 2"))
+//                    List.of(
+//                            new Scorpion("Scorpion 1"),
+//                            new Scorpion("Scorpion 2"),
+//                            new Scorpion("Scorpion 3"),
+//                            new Scorpion("Scorpion 4"),
+//                            new Scorpion("Scorpion 5"),
+//                            new Scorpion("Scorpion 6")
+//                    )
 //                    List.of(new Lion("Lion 1"), new Lion("Lion 2"))
 //                    List.of(new Hydra("Hydra", 5))
 //                    List.of(new Gargoyle("Gargoyle"))
